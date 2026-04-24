@@ -1,0 +1,27 @@
+section {
+    padding-top: 100px;
+    padding-bottom: 50px;
+}
+
+.carousel-control-prev-icon {
+    background-image: url(../images/left-chevron.png);
+    color: black;
+}
+
+.carousel-control-next-icon {
+    background-image: url(../images/chevron.png);
+    color: black;
+}
+
+.carousel-control-next,
+.carousel-control-prev {
+    width: 20px;
+}
+
+.carousel-control-next {
+    right: -35px;
+}
+
+.carousel-control-prev {
+    left: -35px;
+}
